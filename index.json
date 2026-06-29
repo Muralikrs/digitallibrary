@@ -1,0 +1,123 @@
+[
+    {
+        
+        "name":"An-Honest-Thief",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },
+    {
+        
+        "name":"Notes-from-the-Underground",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"Poor-Folk",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Adolescent-by-Fyodor-Dostoevsky",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Brothers-Karamazov",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Double",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Eternal-Husband",
+        "author":"Fyodor Dostoevsky",
+        "type":"Fiction"
+    },{
+        
+        "name":"The-Gambler",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Idiot",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },{
+        
+        "name":"The-Possessed",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    },
+    {
+        
+        "name":"White-Nights-And-Other-Stories",
+        "author":"Fyodor Dostoevsky",
+        "type":"Literature"
+    }
+
+    ,
+    {
+        "name":"Sapiens",
+        "author":"Yuval Noah Harari",
+        "type":"History"
+    },
+    {
+        "name":"The-History-of-the-Ancient-World",
+        "author":"Susan Wise Bauer",
+        "type":"History"
+    },
+    {
+        "name":"Guns-Germs-and-Steel",
+        "author":"Jared Diamond",
+        "type":"History"
+    },
+    {
+        "name":"The-Silk-Roads",
+        "author":"Peter Frankopan",
+        "type":"History"
+    },
+    {
+        "name":"The-Crusades",
+        "author":"Thomas Asbridge",
+        "type":"History"
+    },
+   
+    {
+        "name":"The-Rise-and-Fall-of-the-Third-Reich",
+        "author":"William L. Shirer",
+        "type":"History"
+    },
+    
+    {
+        "name":"The-Republic",
+        "author":"Plato",
+        "type":"Philosophy"
+    },
+    {
+        "name":"Meditations",
+        "author":"Marcus Aurelius",
+        "type":"Philosophy"
+    },
+    {
+        "name":"Beyond-Good-and-Evil",
+        "author":"Friedrich Nietzsche",
+        "type":"Philosophy"
+    },
+   
+    {
+        "name":"Critique-of-Pure-Reason",
+        "author":"Immanuel Kant",
+        "type":"Philosophy"
+    },
+    {
+        "name":"The-Problems-of-Philosophy",
+        "author":"Bertrand Russell",
+        "type":"Philosophy"
+    }
+  
+
+    
+]
